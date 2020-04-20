@@ -10,7 +10,7 @@
 ## About Norming
 
 [N1: About Norms](https://github.com/pxnt/BTEN/wiki/N1_EN)    
-[N2: Submitting Norms]()
+[N2: Submitting Norms](https://github.com/pxnt/BTEN/wiki/N2_EN)
 
 
 ***
