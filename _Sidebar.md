@@ -1,3 +1,4 @@
-# Getting Started
+## Getting Started
 
-[About Norms](https://github.com/pxnt/BTEN/wiki/N1_EN)
+[About Norms(EN)](https://github.com/pxnt/BTEN/wiki/N1_EN)
+[Über Normen[DE](https://github.com/pxnt/BTEN/wiki/N1_DE)
