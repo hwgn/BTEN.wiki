@@ -1,8 +1,8 @@
 # Index
 
-1. [About Norming](https://github.com/pxnt/BTEN/wiki/Index_EN/#about-norming)
-2. Streets
-3. Vehicles
+1. [About Norming](https://github.com/pxnt/BTEN/wiki/Index_EN#about-norming)
+2. [Streets](https://github.com/pxnt/BTEN/wiki/Index_EN#streets)
+3. [Vehicles](https://github.com/pxnt/BTEN/wiki/Index_EN#vehicles)
 
 ***
 
