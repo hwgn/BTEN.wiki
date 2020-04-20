@@ -11,7 +11,7 @@
 
 [N1: About Norms](https://github.com/pxnt/BTEN/wiki/N1_EN)    
 [N2: Submitting Norms](https://github.com/pxnt/BTEN/wiki/N2_EN)    
-[N3: Applying for the Norming Committee]()
+[N3: Applying for the Norming Committee](https://github.com/pxnt/BTEN/wiki/N3_EN)
 
 
 ***
