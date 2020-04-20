@@ -11,7 +11,7 @@
 
 [N1: Über Normen](https://github.com/pxnt/BTEN/wiki/N1_DE)    
 [N2: Eine Norm einreichen](https://github.com/pxnt/BTEN/wiki/N2_DE)    
-[N3: Für das Normierungskomitee bewerben]()
+[N3: Für das Normierungskomitee bewerben](https://github.com/pxnt/BTEN/wiki/N3_DE)
 
 
 ***
