@@ -1,3 +1,4 @@
+# How BTEN Works
 BTEN, short for Build The Earth: Norming works as follows:
 
 ***
