@@ -27,4 +27,4 @@ BTEN, short for Build The Earth: Norming works as follows:
 
 3.1 Everyone may use norms anywhere without giving credit.
 
-3.2 Everyone may modify norms any way they please.
+3.2 Everyone may modify norms any way they please, unless the rules of a building team require these norms to be followed, in which case this is subject to discussion.
