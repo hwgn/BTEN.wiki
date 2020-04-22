@@ -1,4 +1,4 @@
-# N6: Bus Stop Sign
+# N6: Bus stop sign
 
 This Norm covers bus stop signs, commonly found at bus stops.
 
