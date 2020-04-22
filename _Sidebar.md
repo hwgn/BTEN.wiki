@@ -1,4 +1,4 @@
-# BTE:N
+# Build The Earth: Norms
 
 ***
 
