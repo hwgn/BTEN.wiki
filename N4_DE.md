@@ -87,6 +87,8 @@ Einsendung: `tamerion#1140 (303990947648110608)`
 
 Diese Norm basiert auf den Grundtext von _tamerion_:
 
+_Fahrbare Abfall- und Wertstoffbehälter: BTEN 840-1 (Behählter mit 2 Rädern), BTEN 840-2 (Behälter mit 4 Rädern) und BTEN 840-3 (Gelbe Säcke)_
+
 _BTEN 840-1: Zwei Beton- oder Keramikblöcke übereinander, auf ihnen ein Teppich liegend. Am oberen Block ein Schild hängend, mit der Aufschrift Papier, Restmüll, Gelbe Tonne oder Bioabfall in der zweiten Zeile. Die Farbe der Blöcke richtet sich nach der örtlich typischen Farbe. Als Standard gilt: Beton: Blau für Papier, Schwarz für Restmüll, Gelb für Gelbe Tonne, Braun oder Grün (Keramik) für Bioabfall. Grauer Beton wird als „Farblose Tonne“ verwendet. Deckel: Blau für Papier, Schwarz für Restmüll, Gelb für Gelbe Tonne, Braun oder Grün für Bioabfall, Grau als „Farbloser Deckel“. Spezifische können mit farblosen Elementen kombiniert werden. Anmerkung: Der Farbzusatz „Hell-“ würde extra erwähnt werden.
 BTEN 840-2: Zwei in 840-1 genormte Tonnen direkt nebeneinander. Die Aufschrift der Schilder erstreckt sich über beide Hälften mit der Trennung Pap-ier, Rest-Müll, Gelbe-Tonne, Bio-Abfall. Wahlweise als Deckel Falltüren oder Halbstufen.
 BTEN 840-3: Als Ersatz der Gelben Tonne, sofern dort üblich. Ein bis zwei gelb gefärbte Glasblöcke aufeinander stehend. Hängender Sack mit schwarzer Glasscheibe und einzelnem Glasblock._
