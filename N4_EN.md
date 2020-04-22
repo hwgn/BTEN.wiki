@@ -4,7 +4,7 @@ This norm applies to rubbish bins (containers), which usually appear with two (4
 
 ### `This Norm has not been converted for non-German countries. Help us by creating Norm Variants for other languages and countries, and submitting them via the Index. Until then, most of this Norm will only be available in German.`
 
-**[This Norm contains examples.](https://github.com/pxnt/BTEN/wiki/N4_DE#examples)**
+**[This Norm contains examples.](https://github.com/pxnt/BTEN/wiki/N4_EN#examples)**
 
 ## 4.1: Behälter mit zwei Rädern
 ### 4.1.0: Kleine Standard-Tonne
