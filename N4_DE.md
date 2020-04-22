@@ -54,7 +54,7 @@ Um einen evtl. Auftretenden Gelben Sack darzustellen, kann wie folgt vorgegangen
 
 # Beispiele
 
-`Die grünen Abfalltonnen sind nicht mehr aktuell, bitte verweise auf die Normen um die richtige Farbwahl sicherzustellen.`
+## `Die grünen Bioabfalltonnen sind nicht mehr aktuell, bitte verweise auf die Normen um die richtige Farbwahl sicherzustellen.`
 
 ## 4.1.1
 
