@@ -20,6 +20,7 @@
 ## Straßen und Infrastruktur
 
 [N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](https://github.com/pxnt/BTEN/wiki/N4_DE)
+[N6: Haltestellenschild](https://github.com/pxnt/BTEN/wiki/N6_DE)
 
 ***
 
