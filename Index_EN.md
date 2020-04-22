@@ -20,6 +20,7 @@
 ## Streets and Infrastructure
 
 [N4: Rubbish container with wheels (for households and companies)](https://github.com/pxnt/BTEN/wiki/N4_EN)
+[N6: Bus stop sign](https://github.com/pxnt/BTEN/wiki/N6_EN)
 
 ***
 
