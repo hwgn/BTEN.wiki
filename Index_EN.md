@@ -1,9 +1,10 @@
 # Index
 
 1. [About Norming](https://github.com/pxnt/BTEN/wiki/Index_EN#about-norming)
-2. [Streets](https://github.com/pxnt/BTEN/wiki/Index_EN#streets)
+2. [Streets and Infrastructure](https://github.com/pxnt/BTEN/wiki/Index_EN#streets-and-infrastructure)
 3. [Vehicles](https://github.com/pxnt/BTEN/wiki/Index_EN#vehicles)
-4. [Building Norms]()
+4. [Building Norms](https://github.com/pxnt/BTEN/wiki/Index_EN#building-norms)
+5. [Other](https://github.com/pxnt/BTEN/wiki/Index_EN#other)
 
 ***
 
@@ -13,5 +14,23 @@
 [N2: Submitting Norms](https://github.com/pxnt/BTEN/wiki/N2_EN)    
 [N3: Applying for the Norming Committee](https://github.com/pxnt/BTEN/wiki/N3_EN)
 
+
+***
+
+## Streets and Infrastructure
+
+[N4: Rubbish container with wheels (for households and companies)](https://github.com/pxnt/BTEN/wiki/N4_EN)
+
+***
+
+## Vehicles
+
+***
+
+## Building Norms
+
+***
+
+## Other
 
 ***
