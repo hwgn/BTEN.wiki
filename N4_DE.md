@@ -37,6 +37,8 @@ Standard-Tonnen mit farblosem Deckel haben zwei entsprechende Betonblöcke über
 * Gelber Beton und "Gelbe Tonne"
 * Brauner Beton oder Hellgrünes Keramik und "Bioabfall"
 
+Der Text wird auf die zweite Zeile geschrieben.
+
 ## 4.2: Behälter mit vier Rädern
 
 Um eine Tonne zu einer Vierrad-Tonne zu modifizieren, müssen zwei identische in 4.1 definierten Tonnen nebeneinander platziert werden. Dabei wird der Text (falls vorhanden) wie folgt auf die Schilder aufgeteilt:
@@ -44,6 +46,8 @@ Um eine Tonne zu einer Vierrad-Tonne zu modifizieren, müssen zwei identische in
 * "Papier wird zu "Pap" und "ier"
 * "Gelbe Tonne" wird zu "Gelbe" und "Tonne"
 * "Bioabfall" wird zu "Bio" und "Abfall"
+
+Der Text wird auf die zweite Zeile geschrieben.
 
 ## 4.3: Gelber Sack
 
