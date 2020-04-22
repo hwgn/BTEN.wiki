@@ -1,6 +1,11 @@
-## [Norm-Index (EN)](https://github.com/pxnt/BTEN/wiki/Index_EN/)    
 ## [Norm-Index (DE)](https://github.com/pxnt/BTEN/wiki/Index_DE/)
+## [Norm-Index (EN)](https://github.com/pxnt/BTEN/wiki/Index_EN/)    
 
 ***
 
-## [Contact/Kontakt](https://forms.gle/En2897GHhoqC1KrD7)
+### [Eine Norm einreichen](https://forms.gle/kxURar1PT6EoLLCj6)
+### [Submit a Norm](https://forms.gle/Kh1iHJYE5ZFjP6Me8)
+
+***
+
+## [Kontakt/Contact](https://forms.gle/En2897GHhoqC1KrD7)
