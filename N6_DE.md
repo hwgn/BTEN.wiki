@@ -10,8 +10,8 @@ Um ein Haltestellenschild zu errichten, geht man wie folgt vor:
 * Setze drei Eisengitter übereinander.
 * Setze den Haltestellen "H" Banner oben drauf, ausgerichtet in eine der Fahrtrichtungen.
 
-**Haltestellen "H" Banner** (funktioniert nur in 1.12, der Version von BTE): `/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15}]}}`    
-Falls der Server aktualisiert wird, funktioniert dieser Command: `/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"}]}}`
+**Haltestellen "H" Banner** (funktioniert nur in 1.12, der Version von BTE): `/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`    
+Falls der Server aktualisiert wird, funktioniert dieser Command: `/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`
 
 Bei Bedarf kannst du ein oder mehrere Fahrplan-Schilder hinzufügen, dabei gehst du wie folgt vor:
 
@@ -26,11 +26,12 @@ Dabei ist die Grundlage ein (meist weißer) Hintergrund, sowie das Rahmen-Patter
 ## 6.1
 
 ![](https://media.discordapp.net/attachments/702537093527765083/702592292925734922/n7.png)    
-Haltestellenschilder mit einem, keinen und drei Fahrplänen.
+Haltestellenschilder mit einem, keinen und drei Fahrplänen. Der Haltestellen-Banner ist nicht mehr aktuell, der `/give` command weiter oben aber schon.
 
 # Autoren
 
 Einsendung: `𝔇'𝔞𝔪𝔡𝔯𝔢 𝔗𝔬𝔪𝔞𝔱𝔬#0768 (572715030135439360)`
+Verbesserung des Haltestellenschilds: `Lugitaro#0719 (183966508681003011)`
 
 # Weitere Information
 
