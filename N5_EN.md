@@ -1,0 +1,31 @@
+# N5: Shopping venture
+
+This Norm regards shopping ventures, mostly found around stores.
+
+**[This Norm contains examples.](https://github.com/pxnt/BTEN/wiki/N5_EN#examples)**
+
+## 5.1: Shopping venture
+
+To create a single shopping venture, follow these steps:
+* Place two iron blocks into the ground
+* 6 iron trapdoors are placed surrounding the blocks to create a rectangle
+* On one of the shorter sides, a fence gate is placed and opened, to represent the handlebar.
+
+# Examples
+
+## 5.1
+
+![](https://puu.sh/FAYlh/033164e19e.png)    
+A shopping venture in front of an EDEKA store.
+
+# Authors
+
+Submission: `k44du2#8049 (105057582737002496)`
+
+# More Information
+
+This Norm is based on a German submission by _k44du2_:
+
+_Einkaufswagen_
+
+_Im Boden sind 2 Eisenblöcke, darauf befinden sich 6 Iron Tradoors, welche die Blöcke ummanteln. An einem Ende kommt zum schieben dann ein offenes Zauntor hin._
