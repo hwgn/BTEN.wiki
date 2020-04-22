@@ -10,8 +10,8 @@ To erect a bus stop sign, follow these steps:
 * Place three iron bars on top of one another.
 * Place the a bus stop banner on top.
 
-**Command for (German) bus stop banner** (works in 1.12, BTE's version): `/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15}]}}`    
-If the server gets upgraded, use: `/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"}]}}`
+**Command for (German) bus stop banner** (works in 1.12, BTE's version): `/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`    
+If the server gets upgraded, use: `/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`
 
 If you intend to add timetables:
 
@@ -26,11 +26,12 @@ Generally speaking the basis is often a white background, with the frame pattern
 ## 6.1
 
 ![](https://media.discordapp.net/attachments/702537093527765083/702592292925734922/n7.png)    
-Bus stop signs with one, none and three timetables.
+Bus stop signs with one, none and three timetables. The bus stop banner is slightly outdated, unlike the /give command.
 
 # Authors
 
-Submission: `𝔇'𝔞𝔪𝔡𝔯𝔢 𝔗𝔬𝔪𝔞𝔱𝔬#0768 (572715030135439360)`
+Submission: `𝔇'𝔞𝔪𝔡𝔯𝔢 𝔗𝔬𝔪𝔞𝔱𝔬#0768 (572715030135439360)`    
+Improvements to the bus stop banner: `Lugitaro#0719 (183966508681003011)`
 
 # More information
 
