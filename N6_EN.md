@@ -26,7 +26,7 @@ Generally speaking the basis is often a white background, with the frame pattern
 ## 6.1
 
 ![](https://media.discordapp.net/attachments/702537093527765083/702592292925734922/n7.png)    
-Bus stop signs with one, none and three timetables. The bus stop banner is slightly outdated, unlike the /give command.
+Bus stop signs with one, none and three timetables. The bus stop banner is slightly outdated, unlike the `/give` command above.
 
 # Authors
 
