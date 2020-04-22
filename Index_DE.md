@@ -3,8 +3,8 @@
 1. [Über Normierung](https://github.com/pxnt/BTEN/wiki/Index_DE#Über-normierung)
 2. [Straßen & Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#stra%C3%9Fen-und-infrastruktur)
 3. [Fahrzeuge](https://github.com/pxnt/BTEN/wiki/Index_DE#fahrzeuge)
-4. [Gebäudenormen]()
-5. [Anderes]()
+4. [Gebäudenormen](https://github.com/pxnt/BTEN/wiki/Index_DE#geb%C3%A4udenormen)
+5. [Anderes](https://github.com/pxnt/BTEN/wiki/Index_DE#anderes)
 
 ***
 
