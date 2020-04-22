@@ -15,7 +15,7 @@ Farblose Mülltonnen haben zwei graue Betonblöcke übereinander, auf der Vorder
 * Schwarzer Teppich und "Restmüll"
 * Blauer Teppich und "Papier"
 * Gelber Teppich und "Gelbe Tonne"
-* Brauner oder Grüner Teppich und "Bioabfall"
+* Brauner oder Dunkelgrüner Teppich und "Bioabfall"
 
 Der Text wird auf die zweite Zeile geschrieben.
 
@@ -25,7 +25,7 @@ Standard-Tonnen haben zwei entsprechende Betonblöcke übereinander, auf der Vor
 * Schwarzer Beton, Schwarzer Teppich und "Restmüll"
 * Blauer Beton, Blauer Teppich und "Papier"
 * Gelber Beton, Gelber Teppich und "Gelbe Tonne"
-* Brauner Beton, Brauner Teppich oder Grünes Terrakotta, Grüner Teppich und "Bioabfall"
+* Brauner Beton, Brauner Teppich oder Hellgrünes Keramik, Dunkelgrüner Teppich und "Bioabfall"
 
 Der Text wird auf die zweite Zeile geschrieben.
 
@@ -35,7 +35,7 @@ Standard-Tonnen mit farblosem Deckel haben zwei entsprechende Betonblöcke über
 * Schwarzer Beton und "Restmüll"
 * Blauer Beton und "Papier"
 * Gelber Beton und "Gelbe Tonne"
-* Brauner Beton oder Grünes Terrakotta und "Bioabfall"
+* Brauner Beton oder Hellgrünes Keramik und "Bioabfall"
 
 ## 4.2: Behälter mit vier Rädern
 
@@ -53,6 +53,8 @@ Um einen evtl. Auftretenden Gelben Sack darzustellen, kann wie folgt vorgegangen
 * Ein gelber Glasblock mit einer schwarzen Scheibe an einer Seite
 
 # Beispiele
+
+`Die grünen Abfalltonnen sind nicht mehr aktuell, bitte verweise auf die Normen um die richtige Farbwahl sicherzustellen.`
 
 ## 4.1.1
 
