@@ -30,7 +30,7 @@ Haltestellenschilder mit einem, keinen und drei Fahrplänen. Der Haltestellen-Ba
 
 # Autoren
 
-Einsendung: `𝔇'𝔞𝔪𝔡𝔯𝔢 𝔗𝔬𝔪𝔞𝔱𝔬#0768 (572715030135439360)`
+Einsendung: `𝔇'𝔞𝔪𝔡𝔯𝔢 𝔗𝔬𝔪𝔞𝔱𝔬#0768 (572715030135439360)`    
 Verbesserung des Haltestellenschilds: `Lugitaro#0719 (183966508681003011)`
 
 # Weitere Information
