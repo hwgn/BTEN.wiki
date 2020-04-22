@@ -1,8 +1,8 @@
 # Index
 
 1. [Über Normierung](https://github.com/pxnt/BTEN/wiki/Index_DE#Über-normierung)
-2. [Straßen & Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#streets)
-3. [Fahrzeuge](https://github.com/pxnt/BTEN/wiki/Index_DE#vehicles)
+2. [Straßen & Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#stra%C3%9Fen-und-infrastruktur)
+3. [Fahrzeuge](https://github.com/pxnt/BTEN/wiki/Index_DE#fahrzeuge)
 4. [Gebäudenormen]()
 5. [Anderes]()
 
@@ -28,5 +28,9 @@
 **
 
 ## Gebäudenormen
+
+**
+
+## Anderes
 
 **
