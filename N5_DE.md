@@ -1,0 +1,31 @@
+# N5: Einkaufswagen
+
+Diese Norm betrifft Einkaufswagen, die meistens bei Einkaufsläden zu finden sind.
+
+**[Diese Norm enthält Beispielbilder.](https://github.com/pxnt/BTEN/wiki/N5_DE#beispiele)**
+
+## 5.1: Einkaufswagen
+
+Um einen einzelnen Einkaufswagen zu errichten, geht man wie folgt vor:
+* Zwei Eisenblöcke werden nebeneinander im Boden eingesetzt
+* 6 Eisen-Falltüren werden an die angrenzenden Blöcke so gesetzt, dass sie ein Rechteck bilden
+* An einer der beiden kurzen Seiten wird ein Zauntor gesetzt und geöffnet. Dieses stellt den Griff her.
+
+# Beispiele
+
+## 5.1
+
+![](https://puu.sh/FAYlh/033164e19e.png)    
+Ein Einkaufswagen vor einem EDEKA-Laden.
+
+# Autoren
+
+Einsendung: `k44du2#8049 (105057582737002496)`
+
+# Weitere Information
+
+Diese Norm basiert auf den Grundtext von _k44du2_:
+
+_Einkaufswagen_
+
+_Im Boden sind 2 Eisenblöcke, darauf befinden sich 6 Iron Tradoors, welche die Blöcke ummanteln. An einem Ende kommt zum schieben dann ein offenes Zauntor hin._
