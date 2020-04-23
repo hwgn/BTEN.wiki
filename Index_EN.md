@@ -11,25 +11,25 @@
 
 ## About Norming
 
-[N1: About Norms](https://github.com/pxnt/BTEN/wiki/N1_EN)    
-[N2: Submitting Norms](https://github.com/pxnt/BTEN/wiki/N2_EN)    
-[N3: Applying for the Norming Committee](https://github.com/pxnt/BTEN/wiki/N3_EN)
+[N1: About Norms](/pxnt/BTEN/wiki/N1_EN)    
+[N2: Submitting Norms](/pxnt/BTEN/wiki/N2_EN)    
+[N3: Applying for the Norming Committee](/pxnt/BTEN/wiki/N3_EN)
 
 
 ***
 
 ## Infrastructure
 ### Streets
-[N4: Rubbish container with wheels (for households and companies)](https://github.com/pxnt/BTEN/wiki/N4_EN)    
-[N6: Bus stop sign](https://github.com/pxnt/BTEN/wiki/N6_EN)
+[N4: Rubbish container with wheels (for households and companies)](/pxnt/BTEN/wiki/N4_EN)    
+[N6: Bus stop sign](/pxnt/BTEN/wiki/N6_EN)
 ### Railways
-[N7: Railways](https://github.com/pxnt/BTEN/wiki/N7_EN)
+[N7: Railways](/pxnt/BTEN/wiki/N7_EN)
 
 ***
 
 ## Vehicles
 
-[N5: Shopping venture](https://github.com/pxnt/BTEN/wiki/N5_EN)
+[N5: Shopping venture](/pxnt/BTEN/wiki/N5_EN)
 
 ***
 
