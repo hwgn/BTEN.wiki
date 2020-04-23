@@ -4,13 +4,13 @@ Diese Norm betrifft den ICE 3, ein Zug gängig in Deutschland.
  
 **[Diese Norm enthält Beispielbilder.](#beispiele)**
 
-### `⚠️ Diese Norm enthält derzeit keine Bauanleitung oder Schematic-Datei. Helfe uns, indem du eine einreichst.`
-
 ## 8.1: ICE 3
 
 Dieser ICE ist 3m Breit (inkl. Banner 5m) und hat eine Länge von 209m. Er passt auf die genormte Art der Schienen.
 
 Derzeit ist es möglich, am Spawn diesen ICE mit WorldEdit zu kopieren.
+
+Alternativ kannst du den ICE hier als `.schematic`-Datei herunterladen: **[Download](https://cdn.discordapp.com/attachments/702906713317310484/702906729985212506/ICE3.schematic)**
 
 # Beispiele
 
