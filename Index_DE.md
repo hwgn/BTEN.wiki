@@ -30,6 +30,7 @@
 ## Fahrzeuge
 
 [N5: Einkaufswagen](/pxnt/BTEN/wiki/N5_DE)
+[N8: ICE 3](/pxnt/BTEN/wiki/N8_DE)
 
 ***
 
