@@ -22,6 +22,7 @@
 ### Straßen
 [N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](/pxnt/BTEN/wiki/N4_DE)    
 [N6: Haltestellenschild](/pxnt/BTEN/wiki/N6_DE)
+[N9: Ampelbanner](/pxnt/BTEN/wiki/N9_DE)
 ### Zugstrecken
 [N7: Schienen](/pxnt/BTEN/wiki/N7_DE)
 
