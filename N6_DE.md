@@ -28,7 +28,7 @@ Dabei ist die Grundlage ein (meist weißer) Hintergrund, sowie das Rahmen-Patter
 ## 6.1
 
 ![](https://media.discordapp.net/attachments/702537093527765083/702592292925734922/n7.png)    
-Haltestellenschilder mit einem, keinen und drei Fahrplänen. Der Haltestellen-Banner ist nicht mehr aktuell, der `/give` command weiter oben aber schon.
+Haltestellenschilder mit einem, keinen und drei Fahrplänen. Der Haltestellen-Banner ist nicht mehr aktuell, der `/setblock` command weiter oben aber schon.
 
 # Autoren
 
