@@ -1,11 +1,11 @@
 # Index
 
-1. [Über Normierung](https://github.com/pxnt/BTEN/wiki/Index_DE#Über-normierung)
-2. [Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#infrastruktur)    
-( [Straßen](https://github.com/pxnt/BTEN/wiki/Index_DE#stra%C3%9Fen) - [Zugstrecken](https://github.com/pxnt/BTEN/wiki/Index_DE#zugstrecken) )
-3. [Fahrzeuge](https://github.com/pxnt/BTEN/wiki/Index_DE#fahrzeuge)
-4. [Gebäudenormen](https://github.com/pxnt/BTEN/wiki/Index_DE#geb%C3%A4udenormen)
-5. [Anderes](https://github.com/pxnt/BTEN/wiki/Index_DE#anderes)
+1. [Über Normierung](#Über-normierung)
+2. [Infrastruktur](#infrastruktur)    
+( [Straßen](#stra%C3%9Fen) - [Zugstrecken](#zugstrecken) )
+3. [Fahrzeuge](#fahrzeuge)
+4. [Gebäudenormen](#geb%C3%A4udenormen)
+5. [Anderes](#anderes)
 
 ***
 
