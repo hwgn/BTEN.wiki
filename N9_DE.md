@@ -8,20 +8,18 @@ Diese Norm betrifft Banner für Ampeln sowohl für Straßenverkehr als auch Spaz
 
 ### ⚠️ `Die Commands für die Banner müssen noch nachgereicht werden.`
 
-**Ampelbanner für Straßenverkehr** (funktioniert nur in 1.12, der Version von BTE): ~~`/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`~~    
-Falls der Server aktualisiert wird, funktioniert dieser Command: ~~`/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`~~
+**Ampelbanner für Straßenverkehr** (funktioniert nur in 1.12, der Version von BTE): `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {Base:1,Patterns:[{Pattern:hhb,Color:10},{Pattern:cbo,Color:0},{Pattern:ms,Color:0},{Pattern:bo,Color:0}]}`    
 
 ## 9.2 Ampelbanner (Fußgänger)
 
-**Ampelbanner für Straßenverkehr** (funktioniert nur in 1.12, der Version von BTE): ~~`/give @p minecraft:banner 1 0 {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`~~    
-Falls der Server aktualisiert wird, funktioniert dieser Command: ~~`/give @p minecraft:yellow_banner{BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`~~
+**Ampelbanner für Straßenverkehr** (funktioniert nur in 1.12, der Version von BTE): `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {Base:7,Patterns:[{Pattern:bt,Color:10},{Pattern:tt,Color:1},{Pattern:mc,Color:11},{Pattern:cbo,Color:0}]}`
 
 # Beispiele
 
 ## 9.1 & 9.2
 
-![](https://i.imgur.com/5MntilH.png)    
-Links der Ampelbanner für den Straßenverkehr, rechts für Fußgänger.
+![](https://cdn.discordapp.com/attachments/702649703853981777/702956092153659482/unknown.png)    
+Rechts der Ampelbanner für den Straßenverkehr, links für Fußgänger.
 
 # Autoren
 
