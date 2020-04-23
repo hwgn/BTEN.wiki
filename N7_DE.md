@@ -2,7 +2,7 @@
 
 Diese Norm betrifft Schienen, wie sie überall vorzufinden sind.
 
-**[Diese Norm enthält Beispielbilder.](https://github.com/pxnt/BTEN/wiki/N7_DE#beispiele)**
+**[Diese Norm enthält Beispielbilder.](#beispiele)**
 
 ## 7.1: Schienen
 
