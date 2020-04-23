@@ -1,0 +1,32 @@
+# N8: ICE 3
+
+This Norm is for the ICE 3, a train found in Germany.
+ 
+**[This Norm contains examples.](#examples)**
+
+### `⚠️ This Norm currently lacks a building instruction or schematic file. Help us by submitting one.`
+
+## 8.1: ICE 3
+
+This ICE measures 3x209m, 5x209m if you add the banners. It fits on the normed railway tracks.
+
+You can copy it from the spawn at the German BTE server.
+
+# Examples
+
+## 8.1
+
+![](https://i.imgur.com/sAmEFGg.png)    
+The ICE 3.
+
+# Authors
+
+Submission: `Dank-Mars#6840 (297450790891683840) aka Mars_killer616`
+
+# More information
+
+This Norm is based on the German text by _Dank-Mars_:
+
+_Zug (ICE 3)_
+
+_Der ICE ist 3m breit (5m wenn man die Banner dazu zählt), 7m hoch und hat eine Länge von 209m; sein Design wurde auf die Schienen angepasst, die in der Norm stehen. Desweiteren sollte eine Vorlage auch am Spawn bereit stehen_
