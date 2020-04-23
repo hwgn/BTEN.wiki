@@ -21,7 +21,8 @@
 ## Infrastructure
 ### Streets
 [N4: Rubbish container with wheels (for households and companies)](/pxnt/BTEN/wiki/N4_EN)    
-[N6: Bus stop sign](/pxnt/BTEN/wiki/N6_EN)
+[N6: Bus stop sign](/pxnt/BTEN/wiki/N6_EN)    
+[N9: Traffic light banner](https://github.com/pxnt/BTEN/wiki/N9_EN)
 ### Railways
 [N7: Railways](/pxnt/BTEN/wiki/N7_EN)
 
