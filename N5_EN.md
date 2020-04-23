@@ -20,6 +20,9 @@ To create a single shopping venture, follow these steps:
 ![](https://puu.sh/FAYlh/033164e19e.png)    
 A shopping venture in front of an EDEKA store.
 
+![](https://cdn.discordapp.com/attachments/702537093527765083/702979548697985044/2020-04-23_22_29_06-Minecraft_1.12.2.png)
+Some stacked traffic ventures.
+
 # Authors
 
 Submission: `k44du2#8049 (105057582737002496)`
