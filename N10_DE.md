@@ -12,7 +12,7 @@ Dieser Doppelstockzug ist 3m Breit und hat eine Höhe von 7m. Er passt auf die g
 
 Derzeit ist es möglich, am Spawn diesen Zug mit WorldEdit zu kopieren.
 
-Alternativ kannst du den ICE hier als `.schematic`-Datei herunterladen: **[Download]()**
+Alternativ kannst du den Zug hier als `.schematic`-Datei herunterladen: **[Download]()**
 
 # Beispiele
 
