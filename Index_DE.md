@@ -11,25 +11,25 @@
 
 ## Über Normierung
 
-[N1: Über Normen](https://github.com/pxnt/BTEN/wiki/N1_DE)    
-[N2: Eine Norm einreichen](https://github.com/pxnt/BTEN/wiki/N2_DE)    
-[N3: Für das Normierungskomitee bewerben](https://github.com/pxnt/BTEN/wiki/N3_DE)
+[N1: Über Normen](/pxnt/BTEN/wiki/N1_DE)    
+[N2: Eine Norm einreichen](/pxnt/BTEN/wiki/N2_DE)    
+[N3: Für das Normierungskomitee bewerben](/pxnt/BTEN/wiki/N3_DE)
 
 
 ***
 
 ## Infrastruktur
 ### Straßen
-[N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](https://github.com/pxnt/BTEN/wiki/N4_DE)    
-[N6: Haltestellenschild](https://github.com/pxnt/BTEN/wiki/N6_DE)
+[N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](/pxnt/BTEN/wiki/N4_DE)    
+[N6: Haltestellenschild](/pxnt/BTEN/wiki/N6_DE)
 ### Zugstrecken
-[N7: Schienen](https://github.com/pxnt/BTEN/wiki/N7_DE)
+[N7: Schienen](/pxnt/BTEN/wiki/N7_DE)
 
 ***
 
 ## Fahrzeuge
 
-[N5: Einkaufswagen](https://github.com/pxnt/BTEN/wiki/N5_DE)
+[N5: Einkaufswagen](/pxnt/BTEN/wiki/N5_DE)
 
 ***
 
