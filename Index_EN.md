@@ -2,7 +2,7 @@
 
 1. [About Norming](https://github.com/pxnt/BTEN/wiki/Index_EN#about-norming)
 2. [Infrastructure](https://github.com/pxnt/BTEN/wiki/Index_EN#infrastructure)    
-( [Streets](https://github.com/pxnt/BTEN/wiki/Index_DE#streets) - [Railways](https://github.com/pxnt/BTEN/wiki/Index_DE#railways) )
+( [Streets](https://github.com/pxnt/BTEN/wiki/Index_EN#streets) - [Railways](https://github.com/pxnt/BTEN/wiki/Index_EN#railways) )
 3. [Vehicles](https://github.com/pxnt/BTEN/wiki/Index_EN#vehicles)
 4. [Building Norms](https://github.com/pxnt/BTEN/wiki/Index_EN#building-norms)
 5. [Other](https://github.com/pxnt/BTEN/wiki/Index_EN#other)
@@ -18,10 +18,12 @@
 
 ***
 
-## Streets and Infrastructure
-
+## Infrastructure
+### Streets
 [N4: Rubbish container with wheels (for households and companies)](https://github.com/pxnt/BTEN/wiki/N4_EN)    
 [N6: Bus stop sign](https://github.com/pxnt/BTEN/wiki/N6_EN)
+### Railways
+[N7: Railways](https://github.com/pxnt/BTEN/wiki/N7_EN)
 
 ***
 
