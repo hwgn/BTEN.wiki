@@ -20,6 +20,9 @@ Um einen einzelnen Einkaufswagen zu errichten, geht man wie folgt vor:
 ![](https://puu.sh/FAYlh/033164e19e.png)    
 Ein Einkaufswagen vor einem EDEKA-Laden.
 
+![](https://cdn.discordapp.com/attachments/702537093527765083/702979548697985044/2020-04-23_22_29_06-Minecraft_1.12.2.png)
+Mehrere Einkaufswagen 'gestapelt'
+
 # Autoren
 
 Einsendung: `k44du2#8049 (105057582737002496)`
