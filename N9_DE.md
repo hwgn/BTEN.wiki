@@ -6,8 +6,6 @@ Diese Norm betrifft Banner für Ampeln sowohl für Straßenverkehr als auch Spaz
 
 ## 9.1: Ampelbanner (Straßenverkehr)
 
-### ⚠️ `Die Commands für die Banner müssen noch nachgereicht werden.`
-
 **Ampelbanner für Straßenverkehr** (funktioniert nur in 1.12, der Version von BTE): `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {Base:1,Patterns:[{Pattern:hhb,Color:10},{Pattern:cbo,Color:0},{Pattern:ms,Color:0},{Pattern:bo,Color:0}]}`    
 
 ## 9.2 Ampelbanner (Fußgänger)
