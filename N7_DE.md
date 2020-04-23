@@ -12,7 +12,9 @@ Um eine 2m langes Schienenstück zu errichten, geht man wie folgt vor:
 * In die Mitte dessen kommt ein weiterer Fichtenholzbrett-Block
 * Auf die äußeren Cobblestone- und Fichtenholzbrett-Stufen werden offene Eisenfalltüren gesetzt
 
-⚠️ *Eisen-Falltüren können nicht offen platziert werden, ohne copy/paste zu verwenden (dafür gibt es am Spawn von BTE Germany vorlagen). Alternativ können Schienensegmente auch als ganzes vom Spawn kopiert werden.*
+Oft wird die Zugschiene in den Boden eingesetzt, oder auf Kies platziert.
+
+⚠️ *Eisen-Falltüren können nicht offen platziert werden, ohne copy/paste zu verwenden (dafür gibt es am Spawn von BTE Germany vorlagen (alternativ //set iron_trapdoor:X, wobei X eine rotation darstellt, z.B 4)). Alternativ können Schienensegmente auch als ganzes vom Spawn kopiert werden.*
 
 Diese Struktur kann beliebig oft wiederholt werden, bis die benötigte Länge erreicht wurde. Um einen Winkel zu erreichen, müssen die Sektionen eventuell versetzt gebaut werden, wobei eine Verbindung der "Schienenteile" durch querstehende Eisenfalltüren erreicht wird.
 
