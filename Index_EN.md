@@ -2,7 +2,7 @@
 
 1. [About Norming](https://github.com/pxnt/BTEN/wiki/Index_EN#about-norming)
 2. [Infrastructure](https://github.com/pxnt/BTEN/wiki/Index_EN#infrastructure)    
-( [Streets](https://github.com/pxnt/BTEN/wiki/Index_EN#streets) - [Railways](https://github.com/pxnt/BTEN/wiki/Index_EN#railways) )
+( [Streets](https://github.com/pxnt/BTEN/wiki/Index_EN#streets) - [Railways](#railways) )
 3. [Vehicles](https://github.com/pxnt/BTEN/wiki/Index_EN#vehicles)
 4. [Building Norms](https://github.com/pxnt/BTEN/wiki/Index_EN#building-norms)
 5. [Other](https://github.com/pxnt/BTEN/wiki/Index_EN#other)
