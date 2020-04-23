@@ -10,8 +10,8 @@ Um ein Haltestellenschild zu errichten, geht man wie folgt vor:
 * Setze drei Eisengitter übereinander.
 * Setze den Haltestellen "H" Banner oben drauf, ausgerichtet in eine der Fahrtrichtungen.
 
-**Haltestellen "H" Banner** (funktioniert nur in 1.12, der Version von BTE): `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`    
-Falls der Server aktualisiert wird, funktioniert dieser Command: `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`
+**Haltestellen "H" Banner**: `
+/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}`
 
 Mit dem Maus-Mittelklick kannst du die Banner nach dem ersten Setzen deinem Inventar hinzufügen.
 
