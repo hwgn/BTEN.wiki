@@ -10,8 +10,8 @@ To erect a bus stop sign, follow these steps:
 * Place three iron bars on top of one another.
 * Place the a bus stop banner on top.
 
-**Command for (German) bus stop banner** (works in 1.12, BTE's version): `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {BlockEntityTag:{Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}}`    
-If the server gets upgraded, use: `/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {BlockEntityTag:{Patterns:[{Color:13,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Pattern:"cbo",Color:0}]}}`
+**Command for (German) bus stop banner**: `
+/setblock ~ ~1 ~ minecraft:standing_banner 0 replace {Base:11,Patterns:[{Pattern:flo,Color:10},{Pattern:bs,Color:15},{Pattern:ts,Color:15},{Pattern:bo,Color:15},{Pattern:cbo,Color:15}]}`
 
 Once placed, use middle click to get the item.
 
@@ -28,7 +28,7 @@ Generally speaking the basis is often a white background, with the frame pattern
 ## 6.1
 
 ![](https://media.discordapp.net/attachments/702537093527765083/702592292925734922/n7.png)    
-Bus stop signs with one, none and three timetables. The bus stop banner is slightly outdated, unlike the `/give` command above.
+Bus stop signs with one, none and three timetables. The bus stop banner is slightly outdated, unlike the `/setblock` command above.
 
 # Authors
 
