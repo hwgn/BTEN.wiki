@@ -15,7 +15,7 @@ Download the train as a `.schematic` file: **[Download](https://cdn.discordapp.c
 ## 11.1
 
 ![](https://i.imgur.com/cy5yBbR.png)    
-Elektrolokomotive (Baureihe 101) mit alten IC Wägen.
+The train.
 
 # Authors
 
