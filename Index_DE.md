@@ -1,7 +1,7 @@
 # Index
 
 1. [Über Normierung](https://github.com/pxnt/BTEN/wiki/Index_DE#Über-normierung)
-2. [Straßen & Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#stra%C3%9Fen-und-infrastruktur)
+2. [Straßen & Infrastruktur](https://github.com/pxnt/BTEN/wiki/Index_DE#infrastruktur)
 3. [Fahrzeuge](https://github.com/pxnt/BTEN/wiki/Index_DE#fahrzeuge)
 4. [Gebäudenormen](https://github.com/pxnt/BTEN/wiki/Index_DE#geb%C3%A4udenormen)
 5. [Anderes](https://github.com/pxnt/BTEN/wiki/Index_DE#anderes)
@@ -17,10 +17,12 @@
 
 ***
 
-## Straßen und Infrastruktur
-
+## Infrastruktur
+### Straßen
 [N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](https://github.com/pxnt/BTEN/wiki/N4_DE)    
 [N6: Haltestellenschild](https://github.com/pxnt/BTEN/wiki/N6_DE)
+### Zugstrecken
+[N7: Schienen](https://github.com/pxnt/BTEN/wiki/N7_DE)
 
 ***
 
