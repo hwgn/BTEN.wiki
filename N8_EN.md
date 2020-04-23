@@ -4,13 +4,13 @@ This Norm is for the ICE 3, a train found in Germany.
  
 **[This Norm contains examples.](#examples)**
 
-### `⚠️ This Norm currently lacks a building instruction or schematic file. Help us by submitting one.`
-
 ## 8.1: ICE 3
 
 This ICE measures 3x209m, 5x209m if you add the banners. It fits on the normed railway tracks.
 
-You can copy it from the spawn at the German BTE server.
+Download the `.schematic` file here: **[Download](https://cdn.discordapp.com/attachments/702906713317310484/702906729985212506/ICE3.schematic)**
+
+You can also copy it from the spawn at the German BTE server.
 
 # Examples
 
