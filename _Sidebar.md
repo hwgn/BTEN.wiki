@@ -1,4 +1,4 @@
-# Build The Earth: Norms
+# Build The Earth: Norming Project
 
 ***
 
