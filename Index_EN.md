@@ -30,6 +30,7 @@
 ## Vehicles
 
 [N5: Shopping venture](/pxnt/BTEN/wiki/N5_EN)
+[N8: ICE 3](/pxnt/BTEN/wiki/N8_EN)
 
 ***
 
