@@ -1,8 +1,6 @@
 # N10: DB Doppelstockzug (Twindexx)
 
 Diese Norm betrifft den DB Doppelstockzug (Twindexx), ein Zug gängig in Deutschland.
- 
-### ⚠️`Derzeit fehlt die .schematic-Datei, welche nachgereicht wird.`
 
 **[Diese Norm enthält Beispielbilder.](#beispiele)**
 
@@ -12,7 +10,7 @@ Dieser Doppelstockzug ist 3m Breit und hat eine Höhe von 7m. Er passt auf die g
 
 Derzeit ist es möglich, am Spawn diesen Zug mit WorldEdit zu kopieren.
 
-Alternativ kannst du den Zug hier als `.schematic`-Datei herunterladen: **[Download]()**
+Alternativ kannst du den Zug hier als `.schematic`-Datei herunterladen: **[Download](https://cdn.discordapp.com/attachments/702943999371116554/703296699329675486/DB_Doppelstockzug.schematic)**
 
 # Beispiele
 
