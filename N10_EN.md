@@ -1,8 +1,6 @@
 # N10: DB Double decker train (Twindexx)
 
 This norm is for the DB Double decker train (Twindexx), a train common in Germany.
- 
-### ⚠️`The .schematic file is still to be added.`
 
 **[This norm contains examples.](#examples)**
 
@@ -10,7 +8,7 @@ This norm is for the DB Double decker train (Twindexx), a train common in German
 
 This train is 3m wide and has a height of 7m. It fits on the normed railway tracks.
 
-Download the `.schematic`-file here: **[Download]()**
+Download the `.schematic`-file here: **[Download](https://cdn.discordapp.com/attachments/702943999371116554/703296699329675486/DB_Doppelstockzug.schematic)**
 
 # Examples
 
