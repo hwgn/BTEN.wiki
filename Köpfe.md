@@ -1,5 +1,9 @@
 ### Hier ist eine Liste aller für das Build The Earth Projekt erstellten Köpfe.
 
+* [Gefahrenzeichen](#gefahrenzeichen)
+* [Vorschriftzeichen](#vorschriftzeichen)
+* [Richtzeichen](#richtzeichen)
+
 # Gefahrenzeichen
 
 ## Achtung
@@ -77,6 +81,9 @@ Achtung
 ## Vorfahrt gewähren
 
 `/give @p skull 1 3 {display:{Name:"Vorfahrt_gewähren"},SkullOwner:{Id:"70e1adab-1da0-4990-a838-a06af6295ee6",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDE1MDZmODQ5OWQ0ZGU4NmI3MDFiMWJiYzg5ZDk2NTRmODJjMzg0NjBjNDFjNGYyNWEzNzk0ODFmN2NiZjdlOCJ9fX0="}]}}}`
+
+
+
 
 
 ***
