@@ -21,7 +21,7 @@ Generelle Version
 
 ## Einseitig verengte Fahrbahn
 
-`/give @p skull 1 3 {display:{Name:"Einseitige Fahrbahnverengung"},SkullOwner:{Id:"ea6e3ffa-9550-42c5-8e57-68172165074d",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc4OGUwMTgxMmNiYjRkZDExMDRlZjAwYTA5ZDE4ZDcyN2VhMTdjODFmMmI1ZThhMWFkMGIxNzEzNTEzOTBjYiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Einseitig verengte Fahrbahn"},SkullOwner:{Id:"ea6e3ffa-9550-42c5-8e57-68172165074d",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc4OGUwMTgxMmNiYjRkZDExMDRlZjAwYTA5ZDE4ZDcyN2VhMTdjODFmMmI1ZThhMWFkMGIxNzEzNTEzOTBjYiJ9fX0="}]}}}`
 
 ## Fußgänger
 
@@ -30,7 +30,7 @@ Generelle Version
 ## Gefahrenstelle
 "Gefahr"
 
-`/give @p skull 1 3 {display:{Name:"Gefahr"},SkullOwner:{Id:"ac65c5e9-f66c-4dcf-a50a-87e1a5e2eebc",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDBlZjQyYTAxMTZiNDUwZjlkYjM2ODE5OGM4OTIzYzg2OTk3MjlmNzI5OTVlMWEwNzhjZGQwNjQ5ZmMxNGFiNiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Gefahrenstelle"},SkullOwner:{Id:"ac65c5e9-f66c-4dcf-a50a-87e1a5e2eebc",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDBlZjQyYTAxMTZiNDUwZjlkYjM2ODE5OGM4OTIzYzg2OTk3MjlmNzI5OTVlMWEwNzhjZGQwNjQ5ZmMxNGFiNiJ9fX0="}]}}}`
 
 ## Gefälle
 
@@ -57,7 +57,7 @@ Ampel
 ## Kurve (Links)
 Achtung Kurve
 
-`/give @p skull 1 3 {display:{Name:"linkskurve"},SkullOwner:{Id:"753ea01a-fe1e-47db-aaa8-e4c983a5bc03",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjI5N2ZhMjYxZThkMDNlYTc1MWVkZWZiOTRjZjM3NTA2ZjIzMzE4NDY4MDg4Y2NhZTIxMzFmYTQ5OTk5OWFjYyJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Kurve (Links)"},SkullOwner:{Id:"753ea01a-fe1e-47db-aaa8-e4c983a5bc03",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjI5N2ZhMjYxZThkMDNlYTc1MWVkZWZiOTRjZjM3NTA2ZjIzMzE4NDY4MDg4Y2NhZTIxMzFmYTQ5OTk5OWFjYyJ9fX0="}]}}}`
 
 ## Radfahrer
 Achtung Radfahrer
@@ -68,19 +68,19 @@ Achtung Radfahrer
 ## Kurve (Rechts)
 Achtung
 
-`/give @p skull 1 3 {display:{Name:"Rechtskurve"},SkullOwner:{Id:"63b01843-fbe2-4e01-b1ff-8349d7691c7b",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjdhNWNlZTdkZTE0NjJkMTJlOWNiZTUzYjUzMDM5NmUxOGMyNTlmNWJhNTkzNTgwMTliNmVlNjMyZTcyYzI2MiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Kurve (Rechts)"},SkullOwner:{Id:"63b01843-fbe2-4e01-b1ff-8349d7691c7b",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjdhNWNlZTdkZTE0NjJkMTJlOWNiZTUzYjUzMDM5NmUxOGMyNTlmNWJhNTkzNTgwMTliNmVlNjMyZTcyYzI2MiJ9fX0="}]}}}`
 
 ## Unebene Fahrbahn
 
-`/give @p skull 1 3 {display:{Name:"Unebene_Fahrbahn"},SkullOwner:{Id:"3b9db8cc-ea9e-439d-9b33-dc5d60d5c7c4",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YyMGM5MDhlMTRlNDFmNzM1YmVkNjhhMTVlZmZiMDcxMzAwNGNhNzIwMWFiZmQ1YmU0MWYwYWUwODNiYWU3NiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Unebene Fahrbahn"},SkullOwner:{Id:"3b9db8cc-ea9e-439d-9b33-dc5d60d5c7c4",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YyMGM5MDhlMTRlNDFmNzM1YmVkNjhhMTVlZmZiMDcxMzAwNGNhNzIwMWFiZmQ1YmU0MWYwYWUwODNiYWU3NiJ9fX0="}]}}}`
 
 ## Verengte Straßenbahn
 
-`/give @p skull 1 3 {display:{Name:"Verengte_Fahrbahn"},SkullOwner:{Id:"8e1dea50-d33e-4d55-aee8-cc2bf63aa4c8",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiZWViY2IzNWI2ZmY1MDRjZWE1MTBlYTA1NDA3MDIwMWQ0NjM0ZDIwOTNmY2I2MWE3MGZkNWFjYjcxMjEwYiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Verengte Fahrbahn"},SkullOwner:{Id:"8e1dea50-d33e-4d55-aee8-cc2bf63aa4c8",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFiZWViY2IzNWI2ZmY1MDRjZWE1MTBlYTA1NDA3MDIwMWQ0NjM0ZDIwOTNmY2I2MWE3MGZkNWFjYjcxMjEwYiJ9fX0="}]}}}`
 
 ## Vorfahrt gewähren
 
-`/give @p skull 1 3 {display:{Name:"Vorfahrt_gewähren"},SkullOwner:{Id:"70e1adab-1da0-4990-a838-a06af6295ee6",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDE1MDZmODQ5OWQ0ZGU4NmI3MDFiMWJiYzg5ZDk2NTRmODJjMzg0NjBjNDFjNGYyNWEzNzk0ODFmN2NiZjdlOCJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Vorfahrt gewähren"},SkullOwner:{Id:"70e1adab-1da0-4990-a838-a06af6295ee6",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDE1MDZmODQ5OWQ0ZGU4NmI3MDFiMWJiYzg5ZDk2NTRmODJjMzg0NjBjNDFjNGYyNWEzNzk0ODFmN2NiZjdlOCJ9fX0="}]}}}`
 
 
 
@@ -90,7 +90,7 @@ Achtung
 
 # Vorschriftzeichen
 
-## 5 kmh
+## 5kmh
 Geschwindigkeitsbeschränkung
 
 `/give @p skull 1 3 {display:{Name:"5kmh"},SkullOwner:{Id:"287d1696-23fc-416e-9182-7cddfd4d19e2",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJiMGJiMjg3NmVmMzM1ZDJmZGQzZDA4ZmE1Y2QwMWJlZDkxZTY3YTM2MDE1MGY2NWIwMGU5MWIyM2Y0NmNkOCJ9fX0="}]}}}`
@@ -155,11 +155,11 @@ Geschwindigkeitsbeschränkung
 
 ## Gehweg
 
-`/give @p skull 1 3 {display:{Name:""Gehweg""},SkullOwner:{Id:""985d9e2b-26d0-4f20-a109-6ac5155e48b8"",Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY1ZmE2NTljYzI2NjgxMzBkYmY3ZTExOWY4YjkxNmMwYzYzMDc1M2RjYWNjYWY1YjMzNmE5M2RlNTYwYzJmOCJ9fX0=""}]}}}`
+`/give @p skull 1 3 {display:{Name:"Gehweg"},SkullOwner:{Id:""985d9e2b-26d0-4f20-a109-6ac5155e48b8"",Properties:{textures:[{Value:""eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY1ZmE2NTljYzI2NjgxMzBkYmY3ZTExOWY4YjkxNmMwYzYzMDc1M2RjYWNjYWY1YjMzNmE5M2RlNTYwYzJmOCJ9fX0=""}]}}}`
 
 ## Gemeinsamer Geh- und Radweg
 
-`/give @p skull 1 3 {display:{Name:"Gemeinsamer Gehweg"},SkullOwner:{Id:"c2330b24-bc0a-4c8c-800d-386597aa1815",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM0YTA1OGFiZmJhMWE1MzgxMjI5MGI2NzA5Y2RlN2UzZDU3MjFjNWU2ZGJmMmI0MDVhNDgyNGYzMTg5NWM5In19fQ=="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Gemeinsamer Geh- und Radweg"},SkullOwner:{Id:"c2330b24-bc0a-4c8c-800d-386597aa1815",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM0YTA1OGFiZmJhMWE1MzgxMjI5MGI2NzA5Y2RlN2UzZDU3MjFjNWU2ZGJmMmI0MDVhNDgyNGYzMTg5NWM5In19fQ=="}]}}}`
 
 ## Geradeaus
 
@@ -175,14 +175,14 @@ Geschwindigkeitsbeschränkung
 
 ## Getrennter Rad- und Gehweg
 
-`/give @p skull 1 3 {display:{Name:"Getrennter Gehweg"},SkullOwner:{Id:"2bab0915-17c7-4fe6-9ee1-c0f73ac96872",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc2NTdkZjZhMGY0NjE3MjM4ZGM3MTIyMWM3N2IyZmRmNWViMWI0NjA1ZDdhODMyNmJkMjlkMzE5MzlmZmU3ZCJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Getrennter Rad- und Gehweg"},SkullOwner:{Id:"2bab0915-17c7-4fe6-9ee1-c0f73ac96872",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzc2NTdkZjZhMGY0NjE3MjM4ZGM3MTIyMWM3N2IyZmRmNWViMWI0NjA1ZDdhODMyNmJkMjlkMzE5MzlmZmU3ZCJ9fX0="}]}}}`
 
 ## Haltestelle
 Einseitig
 
 `/give @p skull 1 3 {display:{Name:"Haltestelle"},SkullOwner:{Id:"4b6cd63c-25e3-4265-832b-36b5cb1ba3e1",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGIxMzExODM1MmZjYmI3ZDFkMjNkOTQ2MmE4MzI0OWMzODM5ZWNjNWM3MWE2YzZmN2NmNTNjMmE3YjBkMzRiMCJ9fX0="}]}}}`
 
-## Haltestelle Zweiseitig
+## Haltestelle zweiseitig
 
 `/give @p skull 1 3 {display:{Name:"Haltestelle zweiseitig"},SkullOwner:{Id:"cac74938-842a-4bd8-94d6-c9426e3362cf",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjVmYzgyZjcyNmViNzc2MTQ2MDFlNzYyMjdiZjk3N2E2N2MxMDZjMWY0ODU4YzMyMGJmNzhjMTRjZDAzMDlhMSJ9fX0="}]}}}`
 
@@ -193,12 +193,12 @@ Einseitig
 ## Links
 Links abbiegen, blau
 
-`/give @p skull 1 3 {display:{Name:"links"},SkullOwner:{Id:"576d5d40-0285-41bc-a490-7a9b62ab90b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTEyMWE0NjA5ZTY2ZTAyOTU0NmU3NmU0MzE3Njc0ODE5MzQyZTFmY2Q4NmY4NDJjOTAzYThmMmExODIyZjViYiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Links"},SkullOwner:{Id:"576d5d40-0285-41bc-a490-7a9b62ab90b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTEyMWE0NjA5ZTY2ZTAyOTU0NmU3NmU0MzE3Njc0ODE5MzQyZTFmY2Q4NmY4NDJjOTAzYThmMmExODIyZjViYiJ9fX0="}]}}}`
 
 ## Links Vorbei
 Pfeil nach unten links, blau
 
-`/give @p skull 1 3 {display:{Name:"links vorbei"},SkullOwner:{Id:"132d932e-eaea-4d53-b0e4-8c6f8b9132b2",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2QwYTA4ZTdjMjA4NjhjMDVlNjFmM2M1ODhhYjgwODlhNzUzZWYyMTQ3ZTE5OTMwMjEzZjVhMDhkMTNlOWUwMiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Links Vorbei"},SkullOwner:{Id:"132d932e-eaea-4d53-b0e4-8c6f8b9132b2",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2QwYTA4ZTdjMjA4NjhjMDVlNjFmM2M1ODhhYjgwODlhNzUzZWYyMTQ3ZTE5OTMwMjEzZjVhMDhkMTNlOWUwMiJ9fX0="}]}}}`
 
 ## Radweg
 Blau
@@ -213,7 +213,7 @@ Rechts abbiegen, blau
 ## Rechts vorbei
 Pfeil unten rechts, blau
 
-`/give @p skull 1 3 {display:{Name:"Rechts_vorbei"},SkullOwner:{Id:"defb3ce0-3bf0-455b-ae0f-24ac6a58ace5",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzgyMWRkNjc1OTI1MDZlNDY2YmQxYTM1MzBmOGQxZDFjODkzZWVlMGQ1YWQ3ODQ5MjcyOGE2MzIwMDgwZjk3ZCJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Rechts vorbei"},SkullOwner:{Id:"defb3ce0-3bf0-455b-ae0f-24ac6a58ace5",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzgyMWRkNjc1OTI1MDZlNDY2YmQxYTM1MzBmOGQxZDFjODkzZWVlMGQ1YWQ3ODQ5MjcyOGE2MzIwMDgwZjk3ZCJ9fX0="}]}}}`
 
 ## Stop
 
@@ -222,20 +222,20 @@ Pfeil unten rechts, blau
 ## Verbot der Einfahrt
 Einbahnstraße falsche Richtung
 
-`/give @p skull 1 3 {display:{Name:"Verbot_der_Einfahrt"},SkullOwner:{Id:"3c0752d2-9a01-412d-a948-1bff534753c1",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ0NDQ2NWUzOWQ4OThhN2EwOWQzNTQzZTBjMjgwNWJhYzM4ZTc2YjVhM2E3MTNjYTQ3MTFjZGU4NGViNzIzYSJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Verbot der Einfahrt"},SkullOwner:{Id:"3c0752d2-9a01-412d-a948-1bff534753c1",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ0NDQ2NWUzOWQ4OThhN2EwOWQzNTQzZTBjMjgwNWJhYzM4ZTc2YjVhM2E3MTNjYTQ3MTFjZGU4NGViNzIzYSJ9fX0="}]}}}`
 
 ## Verbot für Fahrräder
 
-`/give @p skull 1 3 {display:{Name:"Verbot_für_Fahrräder"},SkullOwner:{Id:"f80f78f2-b21f-46b6-94a1-85c696c3a072",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBhZjMzYmZiYzkxMDYxNWRkODlhZGE0YzU2YTNiOTUyNzA5MzAxNjJjYWVmYTM1OTVmYmYxZmE4NDRjYzY5ZSJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Verbot für Fahrräder"},SkullOwner:{Id:"f80f78f2-b21f-46b6-94a1-85c696c3a072",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBhZjMzYmZiYzkxMDYxNWRkODlhZGE0YzU2YTNiOTUyNzA5MzAxNjJjYWVmYTM1OTVmYmYxZmE4NDRjYzY5ZSJ9fX0="}]}}}`
 
 ## Verbot für Fahrzeuge aller Art
 Roter Kreis auf weißem Grund
 
-`/give @p skull 1 3 {display:{Name:"Verbot_für_Fahrzeuge"},SkullOwner:{Id:"0e2a3f4a-6238-4b79-af47-53da274fff92",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE0Y2Q2ZTRhNDM1MzVmZGU5NmQ1NmU1NzRlNGQ2ZDRlZmE4OGQyNGYwNTBkOGZhYTA1MDg5ZGQ4YzIwNzczOSJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Verbot für Fahrzeuge aller Art"},SkullOwner:{Id:"0e2a3f4a-6238-4b79-af47-53da274fff92",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE0Y2Q2ZTRhNDM1MzVmZGU5NmQ1NmU1NzRlNGQ2ZDRlZmE4OGQyNGYwNTBkOGZhYTA1MDg5ZGQ4YzIwNzczOSJ9fX0="}]}}}`
 
 ## Verbot für Fußgänger
 
-`/give @p skull 1 3 {display:{Name:"Verbot_für_Fußgänger"},SkullOwner:{Id:"4988aead-1ed2-4e59-b764-cd2034580f6d",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQxNTg5NTgwOTcyMjEyYTBmMmUzMDJiNTdlY2Y3ZmI1MmM2OTYwYmRlNDhhMTMzODEyMmE5Yzc4NDkxM2ExIn19fQ=="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Verbot für Fußgänger"},SkullOwner:{Id:"4988aead-1ed2-4e59-b764-cd2034580f6d",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQxNTg5NTgwOTcyMjEyYTBmMmUzMDJiNTdlY2Y3ZmI1MmM2OTYwYmRlNDhhMTMzODEyMmE5Yzc4NDkxM2ExIn19fQ=="}]}}}`
 
 
 
@@ -274,7 +274,7 @@ Zebrastreifen
 
 ## Spielstraße Ende
 
-`/give @p skull 1 3 {display:{Name:"Spielstraße_ende"},SkullOwner:{Id:"f16d0eb8-8f0c-4954-a4ab-26bd9c0d1bf3",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzUxODIxOTcwMDE5Y2FjY2VhYTIyYTM5NDY3ZmMwY2ViY2ViZDZlNDUwODYzODlmNzU2NDQwM2FjNDhmZjU3ZiJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Spielstraße Ende"},SkullOwner:{Id:"f16d0eb8-8f0c-4954-a4ab-26bd9c0d1bf3",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzUxODIxOTcwMDE5Y2FjY2VhYTIyYTM5NDY3ZmMwY2ViY2ViZDZlNDUwODYzODlmNzU2NDQwM2FjNDhmZjU3ZiJ9fX0="}]}}}`
 
 ## Vorfahrt
 Rotes Dreieck, gültig für eine Kreuzung
@@ -288,8 +288,8 @@ Gelbe Raute
 
 ## Vorfahrtsstraße Ende
 
-`/give @p skull 1 3 {display:{Name:"Vorfahrtsstraße_ende"},SkullOwner:{Id:"e7a2dc5d-0437-4bf5-996f-f4bbf0f23ce3",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTExNDAzMjllNThkODk5NTQ0NjM5YzMzOGJkMjkzZTg3NDQzYzRmNjEzZDNmOWY4MjQyZmY2MGE3ODFlN2Q5NSJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Vorfahrtsstraße Ende"},SkullOwner:{Id:"e7a2dc5d-0437-4bf5-996f-f4bbf0f23ce3",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTExNDAzMjllNThkODk5NTQ0NjM5YzMzOGJkMjkzZTg3NDQzYzRmNjEzZDNmOWY4MjQyZmY2MGE3ODFlN2Q5NSJ9fX0="}]}}}`
 
 ## Vorrang vor dem Gegenverkehr
 
-`/give @p skull 1 3 {display:{Name:"Vorrang_vor_Gegenverkehr"},SkullOwner:{Id:"f41727cc-8547-492e-92fd-60de2141f211",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI3ZGE0ZmZmNzY3OTU4ZGRiYzQxYmU1NDRhNTRkMjljYTNmN2Q1YTczYjY4ZWZmYWU2YTAyZjQ2MWY3NzJlNyJ9fX0="}]}}}`
+`/give @p skull 1 3 {display:{Name:"Vorrang vor dem Gegenverkehr"},SkullOwner:{Id:"f41727cc-8547-492e-92fd-60de2141f211",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI3ZGE0ZmZmNzY3OTU4ZGRiYzQxYmU1NDRhNTRkMjljYTNmN2Q1YTczYjY4ZWZmYWU2YTAyZjQ2MWY3NzJlNyJ9fX0="}]}}}`
