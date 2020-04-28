@@ -5,7 +5,7 @@ This Norm is for all Flags of German states.
 
 ## 12.1:  Flags of German states
 
-All flags of German states can be found at spawn and can be copied with the help of Worldedit. They can be found as a single banner as well as a 2*3 flag with a flagpole. This flagpole is (to be inserted) blocks high, consists of cobblestone walls and is finished by a Playerhead:
+All flags of German states can be found at spawn and can be copied with the help of Worldedit. They can be found as a single banner as well as a 2*3 flag with a flagpole. This flagpole is 7 blocks high, consists of cobblestone walls and is finished by a Playerhead:
 <br>
 **Flagpole**: `
 to be inserted
@@ -13,9 +13,29 @@ to be inserted
 
 # Examples
 
-## 12.1
+![](https://i.imgur.com/QKSSRaJ.png)    
+Saxony-Anhalt and Saxony
 
-![](https://i.imgur.com/)    
+![](https://i.imgur.com/9fvUacg.png)    
+Schleswig-Holstein and Thuringia
+
+![](https://i.imgur.com/JZtYtRr.png)    
+Rhineland-Palatinate and Lower Saxony
+
+![](https://i.imgur.com/YrTEBtt.png)    
+Saarland and North Rhine-Westphalia
+
+![](https://i.imgur.com/Lg1h67n.png)    
+Bremen and Hamburg
+
+![](https://i.imgur.com/HcSp7ZI.png)    
+Hesse and Mecklenburg-Vorpommern
+
+![](https://i.imgur.com/Ai66P7A.png)    
+Berlin and Brandenburg
+
+![](https://i.imgur.com/v5Q6Scy.png)    
+Baden-Württemberg and Bavaria
 
 # Authors
 
