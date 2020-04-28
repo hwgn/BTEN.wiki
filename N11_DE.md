@@ -4,7 +4,7 @@ Diese Norm betrifft den Elektrolokomotive der Baureihe 101 mitsamt alten IC Wäg
 
 **[Diese Norm enthält Beispielbilder.](#beispiele)**
 
-## 10.1:  Elektrolokomotive (Baureihe 101) + alte IC Wägen
+## 11.1:  Elektrolokomotive (Baureihe 101) + alte IC Wägen
 
 Dieser Zug ist 3m breit (5m mit Bannern), 7m hoch und 203m lang. Er passt auf die genormte Art der Schienen.
 
