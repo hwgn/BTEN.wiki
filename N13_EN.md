@@ -1,4 +1,4 @@
-# N13:  Länderflaggen
+# N13:  Country flags
 
 This Norm is for flags of different countries. If you need a flag that isnt normed yet, please contact the Norm team.
 
