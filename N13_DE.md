@@ -9,7 +9,7 @@ Diese Norm betrifft Flaggen verschiedener Länder. Solltest du eine Flagge benö
 Eine Sammlung von Länderflaggen ist am Spawn zu finden. Die Flaggen können mit Worldedit kopiert werden. Sie sind in einer Ausführung als einzelnes Banner zu finden, sowie als 2*3 Fahne mit Fahnenstab. Dieser Fahnenstab ist 7 Blöcke hoch, besteht aus Bruchsteinmauern und wird durch einen Playerhead abgeschlossen:
 <br>
 **Fahnenstange**: `
-to be inserted
+/give @p skull 1 3 {display:{Name:"Orb (golden)"},SkullOwner:{Id:"b7785e4e-f190-4a76-9b4d-2d821e3e0564",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDUyZGNhNjhjOGY4YWY1MzNmYjczN2ZhZWVhY2JlNzE3Yjk2ODc2N2ZjMTg4MjRkYzJkMzdhYzc4OWZjNzcifX19"}]}}}
 `
 
 # Beispiele
