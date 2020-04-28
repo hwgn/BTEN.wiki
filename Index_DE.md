@@ -45,6 +45,12 @@
 
 ***
 
+## Logos, Fahnen und Banner
+### Offizielle Fahnen und Banner
+[N12: Bundesländerflaggen](/pxnt/BTEN/wiki/N12_DE)
+[N12: Länderflaggen](/pxnt/BTEN/wiki/N13_DE)
+***
+
 ## Anderes
 
 [Köpfe](/pxnt/BTEN/wiki/K%C3%B6pfe)
