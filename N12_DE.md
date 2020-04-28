@@ -6,7 +6,11 @@ Diese Norm betrifft sämtliche Flaggen verschiedener Bundesländer.
 
 ## 12.1:  Bundesländerflaggen
 
-Sämtliche Flaggen von Bundesländern in Deutschland sind am Spawn zu finden und können mit Worldedit kopiert werden.
+Sämtliche Flaggen von Bundesländern in Deutschland sind am Spawn zu finden und können mit Worldedit kopiert werden. Sie sind in einer Ausführung als einzelnes Banner zu finden, sowie als 2*3 Fahne mit Fahnenstab. Dieser Fahnenstab ist (to be inserted) Blöcke hoch, besteht aus Bruchsteinmauern und wird durch einen Playerhead abgeschlossen:
+<br>
+**Fahnenstange**: `
+to be inserted
+`
 
 # Beispiele
 
