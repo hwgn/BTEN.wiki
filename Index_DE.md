@@ -1,58 +1,63 @@
 # Index
 
-1. [Über Normierung](#Über-normierung)
-2. [Infrastruktur](#infrastruktur)    
-( [Straßen](#stra%C3%9Fen) - [Zugstrecken](#zugstrecken) )
-3. [Fahrzeuge](#fahrzeuge)    
-( [Autos](#autos) - [LKWs](#lkws) - [Züge](#züge) - [Anderes](#anderes) )
-4. [Gebäudenormen](#geb%C3%A4udenormen)
-5. [Anderes](#anderes-1)
-
-***
-
-## Über Normierung
-
-[N1: Über Normen](/pxnt/BTEN/wiki/N1_DE)    
-[N2: Eine Norm einreichen](/pxnt/BTEN/wiki/N2_DE)    
-[N3: Für das Normierungskomitee bewerben](/pxnt/BTEN/wiki/N3_DE)
+N1. [Über Normierung](##n1-Über-normierung)    
+N2. [Infrastruktur](#n2-infrastruktur)    
+N3. [Fahrzeuge](#n3-fahrzeuge)    
+N4. [Logos, Fahnen und Banner](#n4-logos-fahnen-und-banner)    
+N5. [Dekorationen](#n5-dekorationen)    
+N6. [Anderes](#n6-anderes)    
 
 
 ***
 
-## Infrastruktur
-### Straßen
-[N4: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](/pxnt/BTEN/wiki/N4_DE)    
-[N6: Haltestellenschild](/pxnt/BTEN/wiki/N6_DE)    
-[N9: Ampelbanner](/pxnt/BTEN/wiki/N9_DE)
-### Zugstrecken
-[N7: Schienen](/pxnt/BTEN/wiki/N7_DE)
+## N1: Über Normierung
+
+[N1.1: Über Normen](/pxnt/BTEN/wiki/N1.1_DE)    
+[N1.2: Eine Norm einreichen](/pxnt/BTEN/wiki/N1.2_DE)    
+[N1.3: Für das Normierungskomitee bewerben](/pxnt/BTEN/wiki/N1.3_DE)
+
 
 ***
 
-## Fahrzeuge
-### Autos
-### LKWs
-### Züge   
-[N8: ICE 3](/pxnt/BTEN/wiki/N8_DE)    
-[N10: DB Doppelstockzug (Twindexx)](/pxnt/BTEN/wiki/N10_DE)    
-[N11: Elektrolokomotive (Baureihe 101)](/pxnt/BTEN/wiki/N11_DE)
-### Anderes
-[N5: Einkaufswagen](/pxnt/BTEN/wiki/N5_DE) 
+## N2: Infrastruktur
+### N2.1: Straßen
+[N2.1.1: Fahrende Abfallbehälter (Haushalts- & Gewerbeabfall)](/pxnt/BTEN/wiki/N2.1.1_DE)    
+[N2.1.2: Haltestellenschild](/pxnt/BTEN/wiki/N2.1.2_DE)    
+[N2.1.3: Ampelbanner](/pxnt/BTEN/wiki/N2.1.3_DE)
+### N2.2: Schienenverkehr
+[N2.2.1: Schienen](/pxnt/BTEN/wiki/N2.2.1_DE)
+### N2.3: Verkehrszeichen und -schilder
 
 ***
 
-## Gebäudenormen
+## N3: Fahrzeuge
+### N3.1: Autos
+### N3.2: LKWs
+### N3.3: Züge   
+[N3.3.1: ICE 3](/pxnt/BTEN/wiki/N3.3.1_DE)    
+[N3.3.2: DB Doppelstockzug (Twindexx)](/pxnt/BTEN/wiki/N3.3.2_DE)    
+[N3.3.3: Elektrolokomotive (Baureihe 101)](/pxnt/BTEN/wiki/N11_DE)
+### N3.4: Flugzeuge
+### N3.5: Wasserverkehr
+### N3.6: Anderes
+
+ 
+***
+
+## N4: Logos, Fahnen und Banner
+### N4.1: Offizielle Fahnen und Banner
+[N4.1.1: Bundesländerflaggen](/pxnt/BTEN/wiki/N4.1.1_DE)    
+[N4.1.2: Länderflaggen](/pxnt/BTEN/wiki/N4.1.2_DE)    
+***
+
+## N5: Dekorationen
+### N5.1: Geschäfte
+[N5.1.1: Einkaufswagen](/pxnt/BTEN/wiki/N5.1.1_DE)
+### N5.2: Außendekorationen
 
 ***
 
-## Logos, Fahnen und Banner
-### Offizielle Fahnen und Banner
-[N12: Bundesländerflaggen](/pxnt/BTEN/wiki/N12_DE)
-<br>
-[N13: Länderflaggen](/pxnt/BTEN/wiki/N13_DE)
-***
-
-## Anderes
-
-[Köpfe](/pxnt/BTEN/wiki/K%C3%B6pfe)
+## N6: Anderes
+### N6.1: Glossar
+[N6.1.1: Köpfe](/pxnt/BTEN/wiki/N6.1.1)
 ***
