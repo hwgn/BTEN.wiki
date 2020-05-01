@@ -59,5 +59,5 @@ N6. [Anderes](#n6-anderes)
 
 ## N6: Anderes
 ### N6.1: Glossar
-[N6.1.1: Köpfe](/pxnt/BTEN/wiki/N6.1.1)
+[N6.1.1: Köpfe](/pxnt/BTEN/wiki/N6.1.1_DE)
 ***
