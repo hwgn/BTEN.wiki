@@ -1,50 +1,65 @@
 # Index
 
-1. [About Norming](#about-norming)
-2. [Infrastructure](#infrastructure)    
-( [Streets](#streets) - [Railways](#railways) )
-3. [Vehicles](#vehicles)    
-( [Cars](#cars) - [Trucks](#trucks) - [Trains](#trains) - [Other](#other) )
-4. [Building Norms](#building-norms)
-5. [Other](#other)
+N1. [About Norming](##n1-about-norming)    
+N2. [Infrastrukture](#n2-infrastrukture)    
+N3. [Vehicles](#n3-vehicles)    
+N4. [Logos, Flags and Banner](#n4-logos-flags-and-banner)    
+N5. [Decorations](#n5-decorations)    
+N6. [Other](#n6-other)    
 
 ***
 
-## About Norming
+## N1: About Norming
 
-[N1: About Norms](/pxnt/BTEN/wiki/N1_EN)    
-[N2: Submitting Norms](/pxnt/BTEN/wiki/N2_EN)    
-[N3: Applying for the Norming Committee](/pxnt/BTEN/wiki/N3_EN)
+[N1.1: About Norms](/pxnt/BTEN/wiki/N1.1_EN)    
+[N1.2: Submitting Norms](/pxnt/BTEN/wiki/N1.2_EN)    
+[N1.3: Applying for the Norming Committee](/pxnt/BTEN/wiki/N1.3_EN)
 
-
-***
-
-## Infrastructure
-### Streets
-[N4: Rubbish container with wheels (for households and companies)](/pxnt/BTEN/wiki/N4_EN)    
-[N6: Bus stop sign](/pxnt/BTEN/wiki/N6_EN)    
-[N9: Traffic light banner](https://github.com/pxnt/BTEN/wiki/N9_EN)
-### Railways
-[N7: Railways](/pxnt/BTEN/wiki/N7_EN)
 
 ***
 
-## Vehicles
-### Cars
-### Trucks
-### Trains
-[N8: ICE 3](/pxnt/BTEN/wiki/N8_EN)    
-[N10: DB Double decker train (Twindexx)](/pxnt/BTEN/wiki/N10_EN)    
-[N11: Electric locomotive (Series 101)](/pxnt/BTEN/wiki/N11_EN)
-### Other
-[N5: Shopping venture](/pxnt/BTEN/wiki/N5_EN)   
+## N2: Infrastructure
+### N2.1: Streets
+[N2.1.1: Rubbish container with wheels (for households and companies)](/pxnt/BTEN/wiki/N2.1.1_EN)    
+[N2.1.2: Bus stop sign](/pxnt/BTEN/wiki/N2.1.2_EN)    
+[N2.1.3: Traffic light banner](https://github.com/pxnt/BTEN/wiki/N2.1.3_EN)
+### N2.2: Railways
+[N2.2.1: Railways](/pxnt/BTEN/wiki/N2.2.1_EN)
+### N2.3: Traffic signs
 
 ***
 
-## Building Norms
+## N3: Vehicles
+### N3.1: Cars
+### N3.2: Trucks
+### N3.3: Trains
+[N3.3.1: ICE 3](/pxnt/BTEN/wiki/N3.3.1_EN)    
+[N3.3.2: DB Double decker train (Twindexx)](/pxnt/BTEN/wiki/N3.3.2_EN)    
+[N3.3.3: Electric locomotive (Series 101)](/pxnt/BTEN/wiki/N3.3.3_EN)
+### N3.4: Planes
+### N3.5: Water traffic
+### N3.6: Other
 
 ***
 
-## Other
+## N4: Logos, Flags and Banner
+### N4.1: Official Flags and Banner
+[N4.1.1: Flags of German States](/pxnt/BTEN/wiki/N4.1.1_EN)    
+[N4.1.2: Countryflags](/pxnt/BTEN/wiki/N4.1.2_EN)    
+
+***
+
+
+## N5: Decorations
+### N5.1: Stores
+[N5.1.1: Shopping venture](/pxnt/BTEN/wiki/N5.1.1_EN)   
+### N5.2: Outside decorations
+
+
+
+***
+## N6: Other
+### N6.1: Glossary
+[N6.1.1: Heads](/pxnt/BTEN/wiki/N6.1.1_EN)
 
 ***
