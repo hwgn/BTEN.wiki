@@ -36,7 +36,7 @@ N6. [Anderes](#n6-anderes)
 ### N3.3: Züge   
 [N3.3.1: ICE 3](/pxnt/BTEN/wiki/N3.3.1_DE)    
 [N3.3.2: DB Doppelstockzug (Twindexx)](/pxnt/BTEN/wiki/N3.3.2_DE)    
-[N3.3.3: Elektrolokomotive (Baureihe 101)](/pxnt/BTEN/wiki/N11_DE)
+[N3.3.3: Elektrolokomotive (Baureihe 101)](/pxnt/BTEN/wiki/N3.3.3_DE)
 ### N3.4: Flugzeuge
 ### N3.5: Wasserverkehr
 ### N3.6: Anderes
