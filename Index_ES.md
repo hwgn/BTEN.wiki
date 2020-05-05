@@ -20,12 +20,12 @@ N6. [Otros](#n6-otros)
 
 ## N2: Infraestructura
 ### N2.1: Calles
-[N2.1.1: Contenedor de basura con ruedas (para casas y compañías)](/pxnt/BTEN/wiki/N2.1.1_ES)  
-[N2.1.2: Cartel de parada de autobús](/pxnt/BTEN/wiki/N2.1.2_ES)  
-[N2.1.3: Banner de semáforo](https://github.com/pxnt/BTEN/wiki/N2.1.3_ES)  
-### N2.2: Vías férreas
-[N2.2.1: Vías férreas](/pxnt/BTEN/wiki/N2.2.1_ES)  
-### N2.3: Señales de tráfico
+[N2.1.1: Contenedor de Basura con Ruedas (para casas y compañías)](/pxnt/BTEN/wiki/N2.1.1_ES)  
+[N2.1.2: Cartel de Parada de Autobús](/pxnt/BTEN/wiki/N2.1.2_ES)  
+[N2.1.3: Banner de Semáforo](https://github.com/pxnt/BTEN/wiki/N2.1.3_ES)  
+### N2.2: Vías Férreas
+[N2.2.1: Vías Férreas](/pxnt/BTEN/wiki/N2.2.1_ES)  
+### N2.3: Señales de Tráfico
 
 ***
 
@@ -34,10 +34,10 @@ N6. [Otros](#n6-otros)
 ### N3.2: Camiones
 ### N3.3: Trenes
 [N3.3.1: ICE 3](/pxnt/BTEN/wiki/N3.3.1_ES)  
-[N3.3.2: Tren de dos pisos (Twindexx)](/pxnt/BTEN/wiki/N3.3.2_ES)  
-[N3.3.3: Locomotora eléctrica (Series 101)](/pxnt/BTEN/wiki/N3.3.3_ES)  
+[N3.3.2: Tren de Dos Pisos (Twindexx)](/pxnt/BTEN/wiki/N3.3.2_ES)  
+[N3.3.3: Locomotora Eléctrica (Series 101)](/pxnt/BTEN/wiki/N3.3.3_ES)  
 ### N3.4: Aviones
-### N3.5: Tráfico de aguas
+### N3.5: Tráfico de Aguas
 ### N3.6: Otros
 
 ***
