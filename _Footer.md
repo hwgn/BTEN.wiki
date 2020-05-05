@@ -1,4 +1,4 @@
-Build The Earth: Norming Project
+This project has the following contributors. Become a contributor by [sending an application.](/pxnt/BTEN/wiki/N1.3_EN)
 ### Core Team 
 * px#3670
 * k44du2#8049
