@@ -4,12 +4,13 @@
 
 ## [Norm-Index (DE)](/pxnt/BTEN/wiki/Index_DE/)
 ## [Norm-Index (EN)](/pxnt/BTEN/wiki/Index_EN/)
-## [Índice de normas](/pxnt/BTEN/wiki/Index_ES/)  
+## [Índice (ES)](/pxnt/BTEN/wiki/Index_ES/)  
 
 ***
 
 ### [Eine Norm einreichen](https://forms.gle/kxURar1PT6EoLLCj6)
 ### [Submit a Norm](https://forms.gle/Kh1iHJYE5ZFjP6Me8)
+### [Enviar una Norma](https://forms.gle/dsYQix9JbLNbuNs86)
 
 ***
 
