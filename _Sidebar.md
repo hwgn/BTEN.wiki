@@ -2,8 +2,9 @@
 
 ***
 
-## [Norm-Index (DE)](https://github.com/pxnt/BTEN/wiki/Index_DE/)
-## [Norm-Index (EN)](https://github.com/pxnt/BTEN/wiki/Index_EN/)    
+## [Norm-Index (DE)](/pxnt/BTEN/wiki/Index_DE/)
+## [Norm-Index (EN)](/pxnt/BTEN/wiki/Index_EN/)
+## [Índice de normas](/pxnt/BTEN/wiki/Index_ES/)  
 
 ***
 
