@@ -1,1 +1,1 @@
-#[Go to the updated Wiki](https://pxnt.github.io/BTEN/)
+# [Go to the updated Wiki](https://pxnt.github.io/BTEN/)
