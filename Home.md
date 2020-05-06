@@ -4,8 +4,4 @@ As Germans do, we like to norm things. By that, we mean to normalize as many str
 
 This document will be available in both German and English.
 
-## [View The Norm-Index (English)](https://github.com/pxnt/BTEN/wiki/Index_EN/)
-
-## [Gehe zum Norm-Index (Deutsch)](https://github.com/pxnt/BTEN/wiki/Index_DE/)
-
-## [Ver el Índice de Normas (Español)](https://github.com/pxnt/BTEN/wiki/Index_ES/)
+# This Wiki has been deprecated. You can now find us at https://pxnt.github.io/BTEN/
